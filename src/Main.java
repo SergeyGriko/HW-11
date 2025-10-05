@@ -33,5 +33,12 @@ public class Main {
 //        int[] arr2 = {1, 2};
 //        System.out.println(Arrays.equals(arr, arr2));
 
+        System.out.println("Задача первая");
+        int[] payments = {237, 312, 211, 259, 294};
+        int sum = 0;
+        for (int current:payments) {
+            sum += current;
+        }
+        System.out.println("Сумма трат за месяц составила " + sum + " рублей");
     }
 }
