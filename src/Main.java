@@ -2,5 +2,36 @@ import java.util.Arrays;
 
 public class Main {
     public static void main(String[] args) {
+
+//        int[] weights = {90, 91, 89, 92, 90, 87, 88, 98, 91, 0, 0, 0};
+//        int[] weightsCopy = {90, 91, 90, 92, 90, 87, 88, 90, 91, 0, 0, 0};
+//        boolean arraysAreEqual = true;
+//        arraysAreEqual = weights.length == weightsCopy.length;
+//        if (arraysAreEqual) {
+//            for (int i = 0; i < weights.length; i++) {
+//                if (weights[i] != weightsCopy[i]) {
+//                    arraysAreEqual = false;
+//                }
+//            }
+//        }
+//        if (arraysAreEqual) {
+//            System.out.println("Массивы одинаковы");
+//        } else {
+//            System.out.println("Массивы не равны");
+//        }
+//        int maxWeight = -1;
+//        for (final int current : weights) {
+//            if (current > maxWeight) {
+//                maxWeight = current;
+//            }
+//        }
+//        System.out.println("Максимальный вес " + maxWeight);
+//        for (int i = 0; i < weights.length - 1 && weights[i + 1] != 0; i++) {
+//            System.out.println(weights[i + 1] - weights[i]);
+//        }
+//        int[] arr = {1, 2};
+//        int[] arr2 = {1, 2};
+//        System.out.println(Arrays.equals(arr, arr2));
+
     }
 }
