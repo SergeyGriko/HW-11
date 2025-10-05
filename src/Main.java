@@ -1,5 +1,3 @@
-import java.util.Arrays;
-
 public class Main {
     public static void main(String[] args) {
 
@@ -40,5 +38,20 @@ public class Main {
             sum += current;
         }
         System.out.println("Сумма трат за месяц составила " + sum + " рублей");
+        System.out.println();
+        System.out.println("Задача вторая");
+        int maxPayment = 0;
+        for (final int current : payments) {
+            if (current > maxPayment) {
+                maxPayment = current;
+            }
+        }
+        int minPayment = maxPayment;
+        for (final int current : payments) {
+            if (current < minPayment) {
+                minPayment = current;
+            }
+        }
+        System.out.println("Минимальная сумма трат за неделю составила " + minPayment + " рублей. Максимальная сумма трат за неделю составила " + maxPayment + " рублей");
     }
 }
