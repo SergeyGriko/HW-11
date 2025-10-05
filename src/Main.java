@@ -34,10 +34,11 @@ public class Main {
         System.out.println("Задача первая");
         int[] payments = {237, 312, 211, 259, 294};
         int sum = 0;
-        for (int current:payments) {
+        for (final int current:payments) {
             sum += current;
         }
         System.out.println("Сумма трат за месяц составила " + sum + " рублей");
+
         System.out.println();
         System.out.println("Задача вторая");
         int maxPayment = 0;
@@ -53,5 +54,17 @@ public class Main {
             }
         }
         System.out.println("Минимальная сумма трат за неделю составила " + minPayment + " рублей. Максимальная сумма трат за неделю составила " + maxPayment + " рублей");
+
+        System.out.println();
+        System.out.println("Задача третья");
+        double sumMonth = 0;
+        double lengthArr = payments.length;
+        for (final int current:payments) {
+            sumMonth += current;
+        }
+        System.out.println("Средняя сумма трат за месяц составила " + sumMonth /lengthArr + " рублей");
+
+        System.out.println();
+        System.out.println("Задача четвертая");
     }
 }
